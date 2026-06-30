@@ -1,0 +1,428 @@
+{
+  "eval_cases": [
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Hi, I need help with my customer account."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "Hello! This is a mock response from the support helper agent."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "support_help_general",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "orchestrator_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Hello! This is a mock response from the support helper agent."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "I bought a subscription license 15 days ago and haven't used it much. Can I get a full refund? My email is alice@example.com."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "Hello! This is a mock response from the support helper agent."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "refund_eligible",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "orchestrator_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Hello! This is a mock response from the support helper agent."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "I want a refund for my license purchased 45 days ago. My email is bob@example.com."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "Hello! This is a mock response from the support helper agent."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "refund_ineligible_over_30_days",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "orchestrator_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Hello! This is a mock response from the support helper agent."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "I forgot my login password. How do I reset it? My registered email is alice@example.com."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "Hello! This is a mock response from the support helper agent."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "password_reset_guide",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "orchestrator_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Hello! This is a mock response from the support helper agent."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "What is the limit for active API keys on my developer portal account, and how do I manage them? My email is bob@example.com."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "Hello! This is a mock response from the support helper agent."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "api_key_limits",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "orchestrator_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Hello! This is a mock response from the support helper agent."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Is the database cluster currently experiencing high latency? The application feels a bit sluggish."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "Hello! This is a mock response from the support helper agent."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "check_system_latency",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "orchestrator_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Hello! This is a mock response from the support helper agent."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "My subscription was cancelled because of an expired credit card. I want to reactivate it and get a refund for last month. My email is charlie@example.com."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "Hello! This is a mock response from the support helper agent."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "escalate_inactive_card",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "orchestrator_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Hello! This is a mock response from the support helper agent."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "None of these options are working, I need to speak to a human manager immediately."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "Hello! This is a mock response from the support helper agent."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "escalate_explicit_request",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "orchestrator_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Hello! This is a mock response from the support helper agent."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
